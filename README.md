@@ -1,3 +1,3 @@
 # Temproary
 this is the temproary project
-in this repo
+in this repo and this repo is good
